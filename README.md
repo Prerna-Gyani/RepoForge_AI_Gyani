@@ -49,4 +49,5 @@ Temporary directories are not a hardened sandbox. Use only trusted repositories.
 - [ ] Add mutation testing and repeated-seed diversity measurements.
 - [ ] Capture actual demo evidence and results.
 
-Team lead: Prerna. Members: [Member 2], [Member 3], [Member 4 optional].
+Team lead: Prerna. Members: Prerna Gyanchandani 
+©️ Prerna Gyanchandani 
