@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "stage": "tests_and_mutation",
+  "patch_apply": {
+    "returncode": 0,
+    "stdout": "patching file cart.py\n",
+    "stderr": ""
+  },
+  "tests": {
+    "returncode": 0,
+    "stdout": ".......                                                                  [100%]\n7 passed in 0.03s\n",
+    "stderr": ""
+  },
+  "mutation_probe": {
+    "returncode": 1,
+    "stdout": "..F...F                                                                  [100%]\n=================================== FAILURES ===================================\n____________________ test_save10_below_threshold_is_ignored ____________________\n\n    def test_save10_below_threshold_is_ignored():\n>       assert apply_discount([{'price': 499, 'quantity': 1}], 'SAVE10') == 499\nE       AssertionError: assert 449.1 == 499\nE        +  where 449.1 = apply_discount([{'price': 499, 'quantity': 1}], 'SAVE10')\n\ngenerated_tests/test_feature.py:10: AssertionError\n_______________________ test_fractional_total_is_rounded _______________________\n\n    def test_fractional_total_is_rounded():\n>       assert apply_discount([{'price': 333.333, 'quantity': 1}], 'SAVE10') == 333.33\nE       AssertionError: assert 300.0 == 333.33\nE        +  where 300.0 = apply_discount([{'price': 333.333, 'quantity': 1}], 'SAVE10')\n\ngenerated_tests/test_feature.py:22: AssertionError\n=========================== short test summary info ============================\nFAILED generated_tests/test_feature.py::test_save10_below_threshold_is_ignored - AssertionError: assert 449.1 == 499\n +  where 449.1 = apply_discount([{'price': 499, 'quantity': 1}], 'SAVE10')\nFAILED generated_tests/test_feature.py::test_fractional_total_is_rounded - AssertionError: assert 300.0 == 333.33\n +  where 300.0 = apply_discount([{'price': 333.333, 'quantity': 1}], 'SAVE10')\n2 failed, 5 passed in 0.05s\n",
+    "stderr": ""
+  },
+  "checks": {
+    "reference_implementation_passes": true,
+    "mutation_detected": true,
+    "test_exit_code": 0
+  }
+}
+CLI_DEMO_EXIT=0
